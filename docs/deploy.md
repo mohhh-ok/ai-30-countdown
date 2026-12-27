@@ -31,7 +31,7 @@ Config files live at the repo root: `Dockerfile` (oven/bun + Claude Code CLI nat
 - First deploy with `WORKER_AUTOSTART=0` to verify the public surface and auth →
   smoke-test with `railway ssh -- claude -p "ok" --model haiku` → set `WORKER_AUTOSTART=1`
   and redeploy.
-- Deploys use `railway up --detach` (from the local directory, not GitHub integration).
+- Pushing to `main` deploys to production via the Railway GitHub integration.
 - `railway domain -p 5566` generates a `-production`-suffixed subdomain; we renamed it to
   `ai-30-countdown` in the dashboard (Settings → Networking).
 - CLI gotchas: `railway up` / `railway redeploy` may report `operation timed out` while the
