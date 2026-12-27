@@ -3,7 +3,7 @@
 # - LLM バックエンドは Claude Code CLI（`claude -p`）。認証はランタイム env
 #   CLAUDE_CODE_OAUTH_TOKEN（`claude setup-token` で発行したサブスク OAuth トークン）。
 #   ※ ANTHROPIC_API_KEY は絶対に env に置かない（従量課金に倒れる。CLAUDE.md 参照）
-FROM oven/bun:1.3.11
+FROM oven/bun:1.5.0
 
 # Claude Code CLI のネイティブインストールに必要な curl / 証明書
 RUN apt-get update \
